@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Integrated Assistance | Digital Marketing Solutions</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      color: #333;
+    }
+    header {
+      background: #1a1a1a;
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    header p {
+      font-size: 1.2rem;
+      margin-top: 10px;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 25px;
+      background: #ff6600;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 4px;
+      font-weight: bold;
+    }
+    .btn:hover {
+      background: #e65c00;
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    section h2 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    .services {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      gap: 20px;
+    }
+    .service {
+      flex: 1 1 250px;
+      background: #f4f4f4;
+      padding: 20px;
+      border-radius: 6px;
+      text-align: center;
+    }
+    footer {
+      background: #1a1a1a;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Integrated Assistance</h1>
+    <p>Smart & Simple Digital Marketing Solutions</p>
+    <a href="#contact" class="btn">Get Started</a>
+  </header>
+
+  <section>
+    <h2>What We Do</h2>
+    <div class="services">
+      <div class="service">
+        <h3>Social Media Marketing</h3>
+        <p>Grow your online presence and engage your audience with effective social strategies.</p>
+      </div>
+      <div class="service">
+        <h3>Web Design</h3>
+        <p>Clean, modern websites built to attract, convert, and keep customers coming back.</p>
+      </div>
+      <div class="service">
+        <h3>Lead Generation</h3>
+        <p>Turn clicks into paying customers with data-driven campaigns that deliver results.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Let’s Work Together</h2>
+    <p style="text-align:center;">Ready to grow your business? Contact us today.</p>
+    <p style="text-align:center;">
+      <a href="mailto:info@integratedassistance.com" class="btn">Contact Us</a>
+    </p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Integrated Assistance. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
